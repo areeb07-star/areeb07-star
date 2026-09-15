@@ -19,6 +19,6 @@ I'm currently learning, building, and exploring technology through practical pro
 - https://secure-file-encryption-and-decryption.onrender.com
 
 ### 🌱 Currently Learning
-Full-Stack Development | AI | | Data Analytics
+Full-Stack Development | AI | Data Analytics
 
 > Learn • Build • Innovate 🚀
