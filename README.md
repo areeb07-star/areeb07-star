@@ -239,9 +239,11 @@ A log monitoring and anomaly detection application that uses N-gram and trigram-
 
 <p align="center">
   <a href="https://github.com/areeb07-star">
-    <img width="95%"
-      src="https://github-readme-activity-graph.vercel.app/graph?username=areeb07-star&bg_color=071426&color=BFDBFE&line=60A5FA&point=3B82F6&area=true&hide_border=true"
-      alt="GitHub contribution activity graph"/>
+    <img
+      src="https://ghchart.rshah.org/2563eb/areeb07-star"
+      alt="Fokaiha's GitHub contribution chart"
+      width="95%"
+    />
   </a>
 </p>
 
