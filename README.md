@@ -240,7 +240,7 @@ A log monitoring and anomaly detection application that uses N-gram-based novelt
 <h2 align="center">🌷 Contribution Activity</h2>
 
 <p align="center">
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/areeb07-star">
     <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" alt="GitHub activity graph"/>
   </a>
 </p>
