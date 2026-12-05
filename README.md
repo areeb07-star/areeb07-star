@@ -1,13 +1,13 @@
 
 <!-- =====================================================
-     FOKAIHA AREEB | GITHUB PROFILE README
-     GitHub: areeb07-star
+     FOKAIHA AREEB | GITHUB PROFILE
+     Username: areeb07-star
      Theme: Midnight Blue
 ====================================================== -->
 
 <!-- HEADER -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:1D4ED8,100:60A5FA&height=210&section=header&text=FOKAIHA%20AREEB&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20DEVELOPMENT%20%7C%20AI%20%7C%20TECHNOLOGY&descAlignY=60&descSize=15" alt="Fokaiha Areeb banner"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:1D4ED8,100:60A5FA&height=210&section=header&text=FOKAIHA%20AREEB&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SOFTWARE%20DEVELOPMENT%20%7C%20AI%20%7C%20TECHNOLOGY&descAlignY=60&descSize=15" alt="Fokaiha Areeb blue banner"/>
 </p>
 
 <h1 align="center">Hey there, I'm Fokaiha Areeb 👋</h1>
@@ -28,7 +28,7 @@
     <img src="https://img.shields.io/github/followers/areeb07-star?label=FOLLOWERS&style=for-the-badge&color=60A5FA&labelColor=071426" alt="Followers"/>
   </a>
   <a href="https://img.shields.io/github/stars/areeb07-star/areeb07-star">
-    <img src="https://img.shields.io/github/stars/areeb07-star/areeb07-star?label=PROFILE+REPO+STARS&style=for-the-badge&color=3B82F6&labelColor=071426" alt="Profile repository stars"/>
+    <img src="https://img.shields.io/github/stars/areeb07-star/areeb07-star?label=STARS&style=for-the-badge&color=3B82F6&labelColor=071426" alt="Stars"/>
   </a>
 </p>
 
@@ -36,7 +36,7 @@
 
 <!-- ABOUT ME -->
 
-<h2 align="center">ABOUT ME</h2>
+<h2 align="center">🌐 ABOUT ME</h2>
 
 <table>
 <tr>
@@ -50,22 +50,23 @@ I enjoy exploring new concepts, developing practical applications, and collabora
 
 - 🎓 Pursuing B.Tech in Computer Science Engineering.
 - 🐍 Interested in Python and Flask development.
-- 🌐 Exploring full-stack web development.
+- 🌐 Exploring Full-Stack Web Development.
 - 🤖 Interested in Artificial Intelligence and Machine Learning.
 - 🔐 Exploring Cybersecurity and secure systems.
 - 📊 Interested in Data Analytics.
 - 🛠️ Learning through real-world projects.
-- 🤝 Believe in teamwork and continuous improvement.
+- 🤝 Believe in teamwork and collaboration.
+- 💡 Always curious to explore new technologies.
 
-**Current focus:** Strengthening my programming skills and building practical applications.
+**Currently focusing on:** Improving programming skills, developing practical applications, and learning new technologies.
 
-**My philosophy:** Build with purpose. Learn continuously. Improve every day.
+**My philosophy:** Code with curiosity. Build with purpose. Grow with consistency.
 
 </td>
 
 <td width="35%" align="center" valign="middle">
 
-<img src="./assets/pic.png" width="100%" alt="Hijab-wearing developer working on a computer"/>
+<img src="./pic.jpeg" width="100%" alt="Hijab-wearing developer working on a computer"/>
 
 </td>
 </tr>
@@ -75,7 +76,7 @@ I enjoy exploring new concepts, developing practical applications, and collabora
 
 <!-- TECH STACK -->
 
-<h2 align="center">TECHNOLOGIES & TOOLS</h2>
+<h2 align="center">💻 TECHNOLOGIES & TOOLS</h2>
 
 <p align="center"><b>Programming Languages</b></p>
 
@@ -108,9 +109,11 @@ I enjoy exploring new concepts, developing practical applications, and collabora
 
 <!-- PROJECTS -->
 
-<h2 align="center">FEATURED PROJECTS</h2>
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
 
-<p align="center">A selection of applications and solutions I've worked on.</p>
+<p align="center">
+  A collection of projects I've developed and collaborated on.
+</p>
 
 <table width="100%">
 <tr>
@@ -120,26 +123,27 @@ I enjoy exploring new concepts, developing practical applications, and collabora
 
 <p align="center">
   <a href="https://talentrade-skill-exchange-platform.onrender.com">
-    <img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-2563EB?style=for-the-badge&logo=render&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=render&logoColor=white"/>
   </a>
 </p>
 
-A skill exchange platform that connects individuals who want to share their knowledge, learn new skills, and collaborate.
+A skill exchange platform that connects individuals who want to share knowledge, exchange skills, and learn from one another.
 
 **Technologies:** Python, Flask, SQLAlchemy, SQLite, HTML, CSS, JavaScript.
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3 align="center">02. Secure File Encryption</h3>
 
 <p align="center">
   <a href="https://secure-file-encryption-and-decryption.onrender.com">
-    <img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-2563EB?style=for-the-badge&logo=render&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=render&logoColor=white"/>
   </a>
 </p>
 
-A web application that allows users to encrypt and decrypt files using cryptographic techniques to protect sensitive information.
+A web-based application that allows users to encrypt and decrypt files using cryptographic techniques to protect sensitive information.
 
 **Technologies:** Python, Flask, Fernet, Cryptography, HTML, CSS, JavaScript.
 
@@ -153,7 +157,7 @@ A web application that allows users to encrypt and decrypt files using cryptogra
 
 <p align="center">
   <a href="https://nova-voice-assistant-three.vercel.app/">
-    <img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>
 
@@ -162,17 +166,18 @@ A next-generation personalized AI voice assistant designed to simplify everyday 
 **Technologies:** Python, JavaScript, AI APIs, Web Technologies.
 
 </td>
+
 <td width="50%" valign="top">
 
 <h3 align="center">04. ENGRAM – AI Memory Assistant</h3>
 
 <p align="center">
   <a href="https://engram-frontend-nine.vercel.app/">
-    <img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
 </p>
 
-An AI-powered assistant designed to support contextual conversations through persistent memory and improved interaction.
+An AI-powered assistant designed to support contextual conversations through persistent memory and improved interactions.
 
 **Technologies:** Python, FastAPI, PostgreSQL, Next.js, Groq, Hindsight.
 
@@ -186,13 +191,13 @@ An AI-powered assistant designed to support contextual conversations through per
 
 <p align="center">
   <a href="https://5btjft2gtk7rtzpiwmtw8f.streamlit.app/">
-    <img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-2563EB?style=for-the-badge&logo=streamlit&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LIVE_DEMO-2563EB?style=for-the-badge&logo=streamlit&logoColor=white"/>
   </a>
 </p>
 
-A log monitoring application that uses N-gram and trigram-based novelty scoring to identify unusual patterns in server logs.
+A log monitoring and anomaly detection application that uses N-gram and trigram-based novelty scoring to identify unusual patterns in server logs.
 
-**Technologies:** Python, Streamlit, N-gram Models, Trigram Analysis, OCR.
+**Technologies:** Python, Streamlit, N-gram Language Models, Trigram Analysis, OCR.
 
 </td>
 </tr>
@@ -200,34 +205,43 @@ A log monitoring application that uses N-gram and trigram-based novelty scoring 
 
 ---
 
-<!-- GITHUB STATS -->
+<!-- GITHUB ANALYTICS -->
 
-<h2 align="center">GITHUB ANALYTICS</h2>
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=areeb07-star&show_icons=true&hide_border=true&bg_color=071426&title_color=60A5FA&icon_color=3B82F6&text_color=BFDBFE&include_all_commits=true" alt="GitHub statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=areeb07-star&layout=compact&hide_border=true&bg_color=071426&title_color=60A5FA&text_color=BFDBFE" alt="Top languages"/>
+  <img width="49%"
+    src="https://github-stats-extended.vercel.app/api?username=areeb07-star&show_icons=true&hide_border=true&bg_color=071426&title_color=60A5FA&icon_color=3B82F6&text_color=BFDBFE&include_all_commits=true"
+    alt="GitHub statistics"/>
+
+  <img width="49%"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=areeb07-star&layout=compact&hide_border=true&bg_color=071426&title_color=60A5FA&text_color=BFDBFE"
+    alt="Top programming languages"/>
 </p>
 
 ---
 
-<!-- STREAK -->
+<!-- CONTRIBUTION STREAK -->
 
-<h2 align="center">CONTRIBUTION STREAK</h2>
+<h2 align="center">🔥 CONTRIBUTION STREAK</h2>
 
 <p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=areeb07-star&theme=dark&hide_border=true&background=071426&stroke=2563EB&ring=60A5FA&fire=3B82F6&currStreakLabel=BFDBFE&sideLabels=60A5FA&dates=BFDBFE" alt="GitHub contribution streak"/>
+  <img width="75%"
+    src="https://streak-stats.demolab.com?user=areeb07-star&theme=dark&hide_border=true&background=071426&stroke=2563EB&ring=60A5FA&fire=3B82F6&currStreakLabel=BFDBFE&sideLabels=60A5FA&dates=BFDBFE"
+    alt="GitHub contribution streak"/>
 </p>
 
 ---
 
 <!-- ACTIVITY GRAPH -->
 
-<h2 align="center">CONTRIBUTION ACTIVITY</h2>
+<h2 align="center">📈 CONTRIBUTION ACTIVITY</h2>
 
 <p align="center">
   <a href="https://github.com/areeb07-star">
-    <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=areeb07-star&bg_color=071426&color=BFDBFE&line=60A5FA&point=3B82F6&area=true&hide_border=true" alt="GitHub contribution activity"/>
+    <img width="95%"
+      src="https://github-readme-activity-graph.vercel.app/graph?username=areeb07-star&bg_color=071426&color=BFDBFE&line=60A5FA&point=3B82F6&area=true&hide_border=true"
+      alt="GitHub contribution activity graph"/>
   </a>
 </p>
 
@@ -235,13 +249,17 @@ A log monitoring application that uses N-gram and trigram-based novelty scoring 
 
 <!-- CONTRIBUTION SNAKE -->
 
-<h2 align="center">CONTRIBUTION SNAKE</h2>
+<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/areeb07-star/areeb07-star/output/github-contribution-grid-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/areeb07-star/areeb07-star/output/github-contribution-grid-snake.svg"/>
-    <img width="95%" src="https://raw.githubusercontent.com/areeb07-star/areeb07-star/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake"/>
+    <source media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/areeb07-star/areeb07-star/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/areeb07-star/areeb07-star/output/github-contribution-grid-snake.svg"/>
+    <img width="95%"
+      src="https://raw.githubusercontent.com/areeb07-star/areeb07-star/output/github-contribution-grid-snake.svg"
+      alt="GitHub contribution snake animation"/>
   </picture>
 </p>
 
@@ -249,36 +267,52 @@ A log monitoring application that uses N-gram and trigram-based novelty scoring 
 
 <!-- CONNECT -->
 
-<h2 align="center">LET'S CONNECT</h2>
+<h2 align="center">🤝 LET'S CONNECT</h2>
 
 <p align="center">
-  I'm always interested in connecting with fellow developers, exchanging ideas, collaborating on projects, and exploring opportunities.
+  I'm always excited to connect with fellow developers, exchange ideas, collaborate on interesting projects, and explore new opportunities.
 </p>
 
 <p align="center">
+
   <a href="https://www.linkedin.com/in/fokaiha-areeb-79ab68326/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+
   <a href="https://github.com/areeb07-star">
-    <img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
+
   <a href="mailto:fokaihaareeb07@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-3B82F6?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-Contact-3B82F6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
+
 </p>
 
 ---
 
+<!-- INSPIRATION -->
+
+<h2 align="center">✨ A LITTLE INSPIRATION</h2>
+
+<p align="center">
+  <i>"Great things are done by a series of small things brought together."</i>
+  <br/>
+  — Vincent van Gogh
+</p>
+
+<p align="center">
+  💙 Learning something new every day. Building something meaningful every step of the way. 💙
+</p>
+
+<p align="center">
+  <b>LEARN • BUILD • INNOVATE • GROW</b>
+</p>
+
 <!-- FOOTER -->
 
 <p align="center">
-  <i>"Great things are built one line of code at a time."</i>
-</p>
-
-<p align="center">
-  <b>Keep Learning. Keep Building. Keep Growing.</b>
-</p>
-
-<p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:1D4ED8,100:60A5FA&height=130&section=footer&animation=fadeIn" alt="Blue waving footer"/>
+  <img width="100%"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:071426,50:1D4ED8,100:60A5FA&height=130&section=footer&animation=fadeIn"
+    alt="Blue waving footer"/>
 </p>
